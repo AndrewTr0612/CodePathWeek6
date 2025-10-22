@@ -1,10 +1,10 @@
 # Web Development Project 4 - *Veni Vici - Cat Discovery App*
 
-Submitted by: **Your Name Here**
+Submitted by: **Thien An Truong**
 
 This web app: **Allows users to discover random cat breeds from around the world. Users can view cat images with breed information (breed name, weight, origin, and life span) and create a ban list to filter out specific attributes they don't want to see. The app features a responsive design with clickable attributes and an interactive ban list system.**
 
-Time spent: **X** hours spent in total
+Time spent: **4** hours spent in total
 
 ## Required Features
 
@@ -56,7 +56,7 @@ The following **additional** features are implemented:
 
 Here's a walkthrough of implemented user stories:
 
-<img src='http://i.imgur.com/link/to/your/gif/file.gif' title='Video Walkthrough' width='' alt='Video Walkthrough' />
+<img src='/Users/takeiteasy/Desktop/Week5/src/assets/Kapture 2025-10-21 at 20.26.54.gif' title='Video Walkthrough' width='' alt='Video Walkthrough' />
 
 <!-- Replace this with whatever GIF tool you used! -->
 GIF created with ...  
