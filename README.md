@@ -1,75 +1,108 @@
-# Web Development Project 5 - Global Weather Dashboard
+# Web Development Project 6 - *Global Weather Dashboard*
 
 Submitted by: **Thien An Truong**
 
-A responsive dashboard that displays weather/climate information for 25 cities worldwide. The app provides realtime search, a country filter, and summary statistics (total cities, average minimum temperature, number of unique countries). Data is loaded from a local dataset (`src/data/weatherData.js`) and displayed using a glassmorphism-themed UI built with Emotion styled components.
+This web app: **An interactive weather dashboard that displays climate information for 25 cities worldwide. Users can explore cities through a searchable dashboard with data visualizations, then click on any city to view detailed climate information including humidity, rainfall patterns, best visiting times, and more. Features include two interactive charts analyzing temperature distribution and geographic diversity, along with a persistent sidebar providing navigation and data insights.**
 
-Time spent: **(3)**
+Time spent: **6** hours spent in total
 
-## Project Status — feature checklist
+## Required Features
 
-The implementation in this repository currently includes the following (checked boxes indicate implemented features):
+The following **required** functionality is completed:
 
-- [x] Dashboard displays a list of items (25 cities) loaded on component mount
-- [x] Each row/card shows at least two features: image, name, country, temperature range, climate
-- [x] `useEffect` with async/await used to simulate fetching data on mount
-- [x] At least three summary statistics: total cities, average minimum temperature, unique countries
-- [x] Search bar that filters results in real time (case-insensitive)
-- [x] Additional filter (country dropdown) that restricts the list by origin
-- [x] Combined filtering (search + country) works together
-- [x] Loading state while data is being fetched (simulated delay)
-- [x] Empty-state UI when no results match filters
-- [x] Responsive layout and hover effects
+- [x] **Clicking on an item in the list view displays more details about it**
+  - Clicking on an item in the dashboard list navigates to a detail view for that item
+  - Detail view includes extra information about the item not included in the dashboard view (humidity, rainfall, best time to visit, population, elevation, detailed description)
+  - The same sidebar is displayed in detail view as in dashboard view
+  - *To ensure an accurate grade, your sidebar **must** be viewable when showing the details view in your recording.*
+- [x] **Each detail view of an item has a direct, unique URL link to that item's detail view page**
+  - Each city has a unique URL route: `/city/1`, `/city/2`, `/city/3`, etc.
+  - Direct URL access works for all 25 cities
+  - *To ensure an accurate grade, the URL/address bar of your web browser **must** be viewable in your recording.*
+- [x] **The app includes at least two unique charts developed using the fetched data that tell an interesting story**
+  - At least two charts should be incorporated into the dashboard view of the site
+  - Each chart should describe a different aspect of the dataset
+  - **Chart 1**: Bar Chart showing Temperature Distribution by Climate Type - reveals that Tropical and Desert climates have the highest minimum temperatures, while Continental and Subarctic climates have the lowest
+  - **Chart 2**: Pie Chart showing Cities Distribution by Country (Top 8) - demonstrates that the United States has the most diverse representation with cities spanning multiple climate zones, followed by UK and Myanmar
 
-Optional / extra features present in the UI:
 
-- [x] Glassmorphism visual style and gradient background
-- [x] High-quality Unsplash images for each city
+The following **optional** features are implemented:
 
-If you need any of the unchecked boxes added, say which feature you'd like me to implement next.
+- [x] The site's customized dashboard contains more content that explains what is interesting about the data 
+  - Added a comprehensive "Data Insights" section explaining fascinating patterns in the dataset
+  - Temperature extremes analysis: Novosibirsk shows 75°F range vs. consistent tropical temperatures
+  - Rainfall comparison: Yangon receives 106 inches/year vs. Phoenix's 8 inches/year (13x difference)
+  - Filter suggestions encouraging users to explore "United States" to see climate diversity within one country
+  - Chart annotations explaining what each visualization reveals about the data
+  - Sidebar includes "Quick Tips" and "Key Insights" sections
+- [x] The site allows users to toggle between different data visualizations
+  - Toggle buttons with eye icons (👁️) for each chart
+  - Users can show/hide the Climate Distribution chart independently
+  - Users can show/hide the Country Distribution chart independently
+  - Visual feedback shows which charts are currently active/visible
+  - Charts maintain their state when toggled
 
-## Key files
+  
+The following **additional** features are implemented:
 
-- `src/App.jsx` — main dashboard component, search/filter logic, statistics and UI
-- `src/main.jsx` — React entry point
-- `src/data/weatherData.js` — local dataset exported as `weatherData`
-- `src/index.css` — global styles
-- `package.json` — scripts & dependencies (Vite + React)
+* [x] **Search Functionality** - Real-time search across city names, countries, temperatures, and climate types
+* [x] **Country Filter Dropdown** - Filter cities by country of origin with combined search + filter capability
+* [x] **Summary Statistics Cards** - Dashboard displays Total Cities (25), Average Min Temperature, and Countries (15)
+* [x] **Loading States** - Smooth loading animation while data is being fetched
+* [x] **Empty State Handling** - User-friendly message when no cities match filter criteria
+* [x] **Responsive Design** - Fully responsive layout that works on desktop, tablet, and mobile devices
+* [x] **Back Navigation** - Easy-to-use back button from detail view to dashboard
+* [x] **404 Handling** - Graceful error page for invalid city IDs
+* [x] **Professional UI Design** - Modern glassmorphism design with backdrop blur effects, gradients, and smooth animations
+* [x] **Hover Effects** - Interactive hover states on all clickable elements
+* [x] **Enhanced Data Model** - All 25 cities include humidity, rainfall, best time to visit, population, elevation, and detailed descriptions
+* [x] **Reusable Components** - Modular architecture with separate Dashboard, CityDetail, and Sidebar components
 
-## Development status (repo maintenance tasks)
+## Video Walkthrough
 
-These tasks are tracked in the project's todo list used by the editor assistant:
+Here's a walkthrough of implemented user stories:
 
-- [x] Locate filename/import mismatches (completed) — found and aligned `weatherData` import
-- [x] Update data file exports/keys (completed) — `src/data/weatherData.js` now exports `weatherData` and uses `temperature`/`climate`
-- [x] Search for leftover mismatches (completed) — repo searched for old names
-- [ ] Run quick verification (not yet run) — optional: start dev server and confirm runtime behavior
-- [x] Edit README to reflect current project (this file) — completed
-- [x] Verify README edits (completed) — README updated and repo scanned for leftover references
+<img src='http://i.imgur.com/link/to/your/gif/file.gif' title='Video Walkthrough' width='' alt='Video Walkthrough' />
 
-If you'd like, I can run the dev server and verify the UI loads and renders without console errors. I can also rename files if you prefer a different filename for the data (for example `citiesData.js`).
+<!-- Replace this with whatever GIF tool you used! -->
+GIF created with ...  
+<!-- Recommended tools:
+[Kap](https://getkap.co/) for macOS
+[ScreenToGif](https://www.screentogif.com/) for Windows
+[peek](https://github.com/phw/peek) for Linux. -->
 
-## How to run locally
+## Notes
 
-1. Install dependencies:
+Challenges encountered while building the app:
 
-```bash
-npm install
-```
+1. **React Router Integration** - Learning to properly set up React Router with BrowserRouter, Routes, and Route components. Ensuring navigation worked smoothly between dashboard and detail views required understanding React Router's navigation patterns and the useParams hook.
 
-2. Start the dev server:
+2. **Chart Data Transformation** - Converting the raw weather data into formats suitable for Recharts visualization. Had to aggregate data by climate type and country, calculate averages, and structure it properly for bar and pie charts.
 
-```bash
-npm run dev
-```
+3. **Component Architecture** - Deciding how to structure the app with shared components. Created a reusable Sidebar component that appears in both views while maintaining proper routing context and active state highlighting.
 
-3. Open http://localhost:5173 in your browser
+4. **Data Model Enhancement** - Extending the original weatherData with additional fields (humidity, rainfall, best time to visit, population, elevation, descriptions) for all 25 cities while maintaining data consistency.
 
-## Notes / Challenges
+5. **Toggle Functionality** - Implementing the chart toggle feature required managing component state and ensuring smooth show/hide transitions without layout shifts.
 
-- Data was provided locally in `src/data/weatherData.js` to avoid dependency on an external API during grading and offline development.
-- Average minimum temperature is calculated by parsing the minimum value from each temperature range string (e.g., `"40 - 70°F"` → `40`).
+6. **Responsive Design** - Making charts responsive using ResponsiveContainer from Recharts, and ensuring the sidebar works well on both desktop (sticky) and mobile (full-width) layouts.
+
+7. **URL Routing and Direct Access** - Ensuring that direct URL access (e.g., typing `/city/5` in the address bar) works correctly and handles invalid IDs gracefully with a 404 page.
+
+8. **Styled Components Organization** - Managing many Emotion styled-components across multiple files while keeping styles maintainable and consistent with the glassmorphism theme.
 
 ## License
 
-This project template is distributed under the Apache 2.0 license (see LICENSE or adapt as needed).
+    Copyright 2025 Thien An Truong
+
+    Licensed under the Apache License, Version 2.0 (the "License");
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+
+        http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.

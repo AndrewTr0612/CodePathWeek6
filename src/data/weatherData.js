@@ -7,7 +7,13 @@ export const weatherData = [
     temperature: "85 - 95°F",
     origin: "Thailand",
     climate: "Tropical Climate",
-    image: "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=500&h=400&fit=crop"
+    image: "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=500&h=400&fit=crop",
+    humidity: "75-85%",
+    rainfall: "60 inches/year",
+    bestTimeToVisit: "November - February",
+    description: "Bangkok features a tropical monsoon climate with high temperatures year-round. The city experiences three distinct seasons: hot, rainy, and cool.",
+    population: "10.7 million",
+    elevation: "5 ft"
   },
   {
     id: 2,
@@ -15,7 +21,13 @@ export const weatherData = [
     temperature: "70 - 85°F",
     origin: "Iran",
     climate: "Desert Climate",
-    image: "https://images.unsplash.com/photo-1601823984263-b55b4d2e8fe3?w=500&h=400&fit=crop"
+    image: "https://images.unsplash.com/photo-1601823984263-b55b4d2e8fe3?w=500&h=400&fit=crop",
+    humidity: "30-40%",
+    rainfall: "10 inches/year",
+    bestTimeToVisit: "April - May, October - November",
+    description: "Tehran has a semi-arid climate with hot, dry summers and cold winters. The city sits at a high elevation, contributing to its unique weather patterns.",
+    population: "9 million",
+    elevation: "3,900 ft"
   },
   {
     id: 3,
@@ -23,7 +35,13 @@ export const weatherData = [
     temperature: "45 - 75°F",
     origin: "United States",
     climate: "Oceanic Climate",
-    image: "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=500&h=400&fit=crop"
+    image: "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=500&h=400&fit=crop",
+    humidity: "65-75%",
+    rainfall: "43 inches/year",
+    bestTimeToVisit: "June - September",
+    description: "Portland enjoys a mild oceanic climate with warm, dry summers and cool, rainy winters. The city is known for its lush greenery year-round.",
+    population: "650,000",
+    elevation: "50 ft"
   },
   {
     id: 4,
@@ -31,7 +49,13 @@ export const weatherData = [
     temperature: "40 - 70°F",
     origin: "United Kingdom",
     climate: "Temperate Climate",
-    image: "https://images.unsplash.com/photo-1513002749550-c59d786b8e6c?w=500&h=400&fit=crop"
+    image: "https://images.unsplash.com/photo-1513002749550-c59d786b8e6c?w=500&h=400&fit=crop",
+    humidity: "70-80%",
+    rainfall: "25 inches/year",
+    bestTimeToVisit: "May - September",
+    description: "London has a temperate oceanic climate with mild temperatures and regular rainfall throughout the year. Summers are warm but rarely hot.",
+    population: "9 million",
+    elevation: "36 ft"
   },
   {
     id: 5,
@@ -39,7 +63,13 @@ export const weatherData = [
     temperature: "45 - 75°F",
     origin: "United States",
     climate: "Marine Climate",
-    image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500&h=400&fit=crop"
+    image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500&h=400&fit=crop",
+    humidity: "60-75%",
+    rainfall: "38 inches/year",
+    bestTimeToVisit: "July - September",
+    description: "Seattle features a marine climate with mild, wet winters and warm, dry summers. The city rarely experiences extreme temperatures.",
+    population: "750,000",
+    elevation: "175 ft"
   },
   {
     id: 6,
@@ -47,7 +77,13 @@ export const weatherData = [
     temperature: "70 - 90°F",
     origin: "United States",
     climate: "Tropical Climate",
-    image: "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=500&h=400&fit=crop"
+    image: "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=500&h=400&fit=crop",
+    humidity: "70-85%",
+    rainfall: "62 inches/year",
+    bestTimeToVisit: "December - May",
+    description: "Miami has a tropical monsoon climate with hot, humid summers and warm winters. The city experiences a distinct wet and dry season.",
+    population: "470,000",
+    elevation: "6 ft"
   },
   {
     id: 7,
@@ -55,7 +91,13 @@ export const weatherData = [
     temperature: "35 - 65°F",
     origin: "United Kingdom",
     climate: "Oceanic Climate",
-    image: "https://images.unsplash.com/photo-1464037866556-6812c9d1c72e?w=500&h=400&fit=crop"
+    image: "https://images.unsplash.com/photo-1464037866556-6812c9d1c72e?w=500&h=400&fit=crop",
+    humidity: "75-85%",
+    rainfall: "27 inches/year",
+    bestTimeToVisit: "June - August",
+    description: "Edinburgh has a temperate maritime climate with cool summers and mild winters. The weather can be unpredictable with frequent changes.",
+    population: "530,000",
+    elevation: "154 ft"
   },
   {
     id: 8,
@@ -63,7 +105,13 @@ export const weatherData = [
     temperature: "60 - 75°F",
     origin: "Ethiopia",
     climate: "Subtropical Climate",
-    image: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=500&h=400&fit=crop"
+    image: "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=500&h=400&fit=crop",
+    humidity: "55-65%",
+    rainfall: "47 inches/year",
+    bestTimeToVisit: "October - June",
+    description: "Addis Ababa enjoys a subtropical highland climate with pleasant temperatures year-round. Its high elevation moderates what would otherwise be tropical heat.",
+    population: "3.4 million",
+    elevation: "7,726 ft"
   },
   {
     id: 9,
@@ -71,7 +119,13 @@ export const weatherData = [
     temperature: "20 - 75°F",
     origin: "Russia",
     climate: "Continental Climate",
-    image: "https://images.unsplash.com/photo-1475274047050-1d0c0975c63e?w=500&h=400&fit=crop"
+    image: "https://images.unsplash.com/photo-1475274047050-1d0c0975c63e?w=500&h=400&fit=crop",
+    humidity: "65-80%",
+    rainfall: "27 inches/year",
+    bestTimeToVisit: "May - September",
+    description: "Moscow has a humid continental climate with warm summers and long, cold winters. Temperature variations between seasons are extreme.",
+    population: "12.5 million",
+    elevation: "512 ft"
   },
   {
     id: 10,
@@ -79,7 +133,13 @@ export const weatherData = [
     temperature: "25 - 80°F",
     origin: "Canada",
     climate: "Continental Climate",
-    image: "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=500&h=400&fit=crop"
+    image: "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=500&h=400&fit=crop",
+    humidity: "60-75%",
+    rainfall: "31 inches/year",
+    bestTimeToVisit: "June - September",
+    description: "Toronto features a humid continental climate with warm, humid summers and cold winters. The city experiences four distinct seasons.",
+    population: "2.9 million",
+    elevation: "249 ft"
   },
   {
     id: 11,
@@ -87,7 +147,13 @@ export const weatherData = [
     temperature: "20 - 70°F",
     origin: "Norway",
     climate: "Subarctic Climate",
-    image: "https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=500&h=400&fit=crop"
+    image: "https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=500&h=400&fit=crop",
+    humidity: "65-80%",
+    rainfall: "30 inches/year",
+    bestTimeToVisit: "May - September",
+    description: "Oslo has a humid continental climate with relatively mild winters for its latitude. Summers are pleasant with long daylight hours.",
+    population: "700,000",
+    elevation: "23 ft"
   },
   {
     id: 12,
@@ -95,7 +161,13 @@ export const weatherData = [
     temperature: "75 - 95°F",
     origin: "Myanmar",
     climate: "Tropical Climate",
-    image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500&h=400&fit=crop"
+    image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=500&h=400&fit=crop",
+    humidity: "75-90%",
+    rainfall: "106 inches/year",
+    bestTimeToVisit: "November - February",
+    description: "Yangon has a tropical monsoon climate with distinct wet and dry seasons. The monsoon season brings heavy rainfall and high humidity.",
+    population: "5.2 million",
+    elevation: "33 ft"
   },
   {
     id: 13,
@@ -103,7 +175,13 @@ export const weatherData = [
     temperature: "70 - 95°F",
     origin: "Thailand",
     climate: "Tropical Climate",
-    image: "https://images.unsplash.com/photo-1416339442236-8ceb164046f8?w=500&h=400&fit=crop"
+    image: "https://images.unsplash.com/photo-1416339442236-8ceb164046f8?w=500&h=400&fit=crop",
+    humidity: "65-75%",
+    rainfall: "45 inches/year",
+    bestTimeToVisit: "November - February",
+    description: "Chiang Mai has a tropical savanna climate with three seasons: hot, cool, and rainy. The city is surrounded by mountains which influence local weather.",
+    population: "130,000",
+    elevation: "1,030 ft"
   },
   {
     id: 14,
@@ -111,7 +189,13 @@ export const weatherData = [
     temperature: "75 - 90°F",
     origin: "Somalia",
     climate: "Desert Climate",
-    image: "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?w=500&h=400&fit=crop"
+    image: "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?w=500&h=400&fit=crop",
+    humidity: "70-80%",
+    rainfall: "17 inches/year",
+    bestTimeToVisit: "December - March",
+    description: "Mogadishu features a hot semi-arid climate with year-round high temperatures. The coastal location moderates what would otherwise be extreme desert heat.",
+    population: "2.4 million",
+    elevation: "30 ft"
   },
   {
     id: 15,
@@ -119,7 +203,13 @@ export const weatherData = [
     temperature: "45 - 85°F",
     origin: "Turkey",
     climate: "Mediterranean Climate",
-    image: "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=500&h=400&fit=crop"
+    image: "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=500&h=400&fit=crop",
+    humidity: "65-75%",
+    rainfall: "32 inches/year",
+    bestTimeToVisit: "April - May, September - October",
+    description: "Istanbul has a transitional climate between Mediterranean and oceanic, with hot summers and cold, rainy winters. Its unique geography affects local weather.",
+    population: "15 million",
+    elevation: "203 ft"
   },
   {
     id: 16,
@@ -127,7 +217,13 @@ export const weatherData = [
     temperature: "70 - 100°F",
     origin: "Myanmar",
     climate: "Tropical Climate",
-    image: "https://images.unsplash.com/photo-1436262513933-a0b06755c784?w=500&h=400&fit=crop"
+    image: "https://images.unsplash.com/photo-1436262513933-a0b06755c784?w=500&h=400&fit=crop",
+    humidity: "60-75%",
+    rainfall: "33 inches/year",
+    bestTimeToVisit: "November - February",
+    description: "Mandalay has a tropical savanna climate with very hot, dry conditions before the monsoon. It's one of the hottest cities in Myanmar.",
+    population: "1.4 million",
+    elevation: "256 ft"
   },
   {
     id: 17,
@@ -135,7 +231,13 @@ export const weatherData = [
     temperature: "40 - 70°F",
     origin: "United Kingdom",
     climate: "Oceanic Climate",
-    image: "https://images.unsplash.com/photo-1501630834273-4b5604d2ee31?w=500&h=400&fit=crop"
+    image: "https://images.unsplash.com/photo-1501630834273-4b5604d2ee31?w=500&h=400&fit=crop",
+    humidity: "75-85%",
+    rainfall: "40 inches/year",
+    bestTimeToVisit: "May - September",
+    description: "Plymouth has a temperate oceanic climate with mild winters and cool summers. The coastal location brings moderate temperatures year-round.",
+    population: "265,000",
+    elevation: "70 ft"
   },
   {
     id: 18,
@@ -143,7 +245,13 @@ export const weatherData = [
     temperature: "25 - 85°F",
     origin: "United States",
     climate: "Semi-arid Climate",
-    image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500&h=400&fit=crop"
+    image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500&h=400&fit=crop",
+    humidity: "40-50%",
+    rainfall: "15 inches/year",
+    bestTimeToVisit: "April - October",
+    description: "Denver has a semi-arid continental climate with four distinct seasons and over 300 days of sunshine annually. Its high elevation creates cool nights.",
+    population: "715,000",
+    elevation: "5,280 ft"
   },
   {
     id: 19,
@@ -151,7 +259,13 @@ export const weatherData = [
     temperature: "20 - 85°F",
     origin: "United States",
     climate: "Continental Climate",
-    image: "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=500&h=400&fit=crop"
+    image: "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=500&h=400&fit=crop",
+    humidity: "60-75%",
+    rainfall: "38 inches/year",
+    bestTimeToVisit: "May - October",
+    description: "Chicago has a humid continental climate with cold, snowy winters and hot, humid summers. Lake Michigan significantly influences the city's weather.",
+    population: "2.7 million",
+    elevation: "594 ft"
   },
   {
     id: 20,
@@ -159,7 +273,13 @@ export const weatherData = [
     temperature: "60 - 105°F",
     origin: "United States",
     climate: "Desert Climate",
-    image: "https://images.unsplash.com/photo-1431794062232-2a99a5431c6c?w=500&h=400&fit=crop"
+    image: "https://images.unsplash.com/photo-1431794062232-2a99a5431c6c?w=500&h=400&fit=crop",
+    humidity: "20-35%",
+    rainfall: "8 inches/year",
+    bestTimeToVisit: "November - April",
+    description: "Phoenix has a hot desert climate with extremely hot summers and mild winters. It's one of the hottest major cities in the United States.",
+    population: "1.7 million",
+    elevation: "1,086 ft"
   },
   {
     id: 21,
@@ -167,7 +287,13 @@ export const weatherData = [
     temperature: "40 - 80°F",
     origin: "France",
     climate: "Oceanic Climate",
-    image: "https://images.unsplash.com/photo-1495567720989-cebdbdd97913?w=500&h=400&fit=crop"
+    image: "https://images.unsplash.com/photo-1495567720989-cebdbdd97913?w=500&h=400&fit=crop",
+    humidity: "65-75%",
+    rainfall: "32 inches/year",
+    bestTimeToVisit: "May - September",
+    description: "Lyon has a humid subtropical climate with hot summers and cool winters. The city experiences moderate rainfall throughout the year.",
+    population: "515,000",
+    elevation: "570 ft"
   },
   {
     id: 22,
@@ -175,7 +301,13 @@ export const weatherData = [
     temperature: "40 - 65°F",
     origin: "Isle of Man",
     climate: "Oceanic Climate",
-    image: "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=500&h=400&fit=crop"
+    image: "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=500&h=400&fit=crop",
+    humidity: "75-85%",
+    rainfall: "45 inches/year",
+    bestTimeToVisit: "May - September",
+    description: "Douglas has a cool oceanic climate with mild temperatures and frequent rainfall. The Irish Sea moderates temperature extremes.",
+    population: "28,000",
+    elevation: "20 ft"
   },
   {
     id: 23,
@@ -183,7 +315,13 @@ export const weatherData = [
     temperature: "40 - 75°F",
     origin: "Canada",
     climate: "Oceanic Climate",
-    image: "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=500&h=400&fit=crop"
+    image: "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=500&h=400&fit=crop",
+    humidity: "65-80%",
+    rainfall: "57 inches/year",
+    bestTimeToVisit: "June - September",
+    description: "Vancouver has a temperate oceanic climate with warm, dry summers and mild, rainy winters. It's one of Canada's warmest cities in winter.",
+    population: "675,000",
+    elevation: "167 ft"
   },
   {
     id: 24,
@@ -191,7 +329,13 @@ export const weatherData = [
     temperature: "40 - 85°F",
     origin: "Japan",
     climate: "Humid Subtropical",
-    image: "https://images.unsplash.com/photo-1536431311719-398b6704d4cc?w=500&h=400&fit=crop"
+    image: "https://images.unsplash.com/photo-1536431311719-398b6704d4cc?w=500&h=400&fit=crop",
+    humidity: "60-75%",
+    rainfall: "60 inches/year",
+    bestTimeToVisit: "March - May, October - November",
+    description: "Tokyo has a humid subtropical climate with hot, humid summers and mild winters. The city experiences four distinct seasons including cherry blossom spring.",
+    population: "14 million",
+    elevation: "131 ft"
   },
   {
     id: 25,
@@ -199,7 +343,13 @@ export const weatherData = [
     temperature: "0 - 75°F",
     origin: "Russia",
     climate: "Continental Climate",
-    image: "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?w=500&h=400&fit=crop"
+    image: "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?w=500&h=400&fit=crop",
+    humidity: "65-80%",
+    rainfall: "16 inches/year",
+    bestTimeToVisit: "June - August",
+    description: "Novosibirsk has an extreme continental climate with very cold winters and warm summers. Temperature variations between seasons are among the most extreme in the world.",
+    population: "1.6 million",
+    elevation: "515 ft"
   }
 ];
 
